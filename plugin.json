@@ -1,6 +1,6 @@
 {
   "name": "seo-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Evidence-based technical SEO, structured data and AI-search readiness for web codebases.",
   "author": {
     "name": "Aotus"
@@ -16,9 +16,9 @@
       "cli"
     ],
     "minVersions": {
-      "ide": "1.3.10",
-      "agent": "1.1.8",
-      "cli": "1.1.10"
+      "ide": "1.0.0",
+      "agent": "1.0.0",
+      "cli": "1.0.0"
     },
     "categories": [
       "SEO",
